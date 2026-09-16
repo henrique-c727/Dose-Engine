@@ -221,7 +221,7 @@ ipykernel>=6.0,<7.0
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<henrique-c727>/DoseEngine.git
+git clone https://github.com/henrique-c727/DoseEngine.git
 cd DoseEngine
 ```
 
